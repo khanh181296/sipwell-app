@@ -18,7 +18,7 @@
     "servings_other": "{{count}} người ăn"
   },
   "tabs": {
-    "home": "Trang chủ",
+    "home": "Hôm nay",
     "settings": "Cài đặt"
   },
   "settings": {
@@ -54,8 +54,8 @@
     "deleteDataMessage": "Món yêu thích, lịch sử, thực đơn, danh sách, thông tin calo và cài đặt trên máy này sẽ bị xoá và không khôi phục được."
   },
   "reminders": {
-    "title": "{{app}} ✨",
-    "body": "Đến giờ rồi nè. Chạm để mở app."
+    "title": "Uống nước thôi 💧",
+    "body": "Vài ngụm cho tỉnh táo. Chạm để ghi lại."
   },
   "validation": {
     "required": "Không được để trống"
@@ -203,5 +203,21 @@
     "breakfast": "Bữa sáng",
     "lunch": "Bữa trưa",
     "dinner": "Bữa tối"
+  },
+  "water": {
+    "title": "Hôm nay",
+    "streak_one": "Chuỗi {{count}} ngày",
+    "streak_other": "Chuỗi {{count}} ngày",
+    "left": "Còn {{ml}} ml nữa",
+    "done": "Đủ nước rồi! Giỏi quá 💙",
+    "add": "Thêm {{ml}} ml",
+    "undo": "Bỏ lần uống vừa rồi",
+    "week": "7 ngày qua",
+    "goalLink": "Mục tiêu mỗi ngày: {{ml}} ml",
+    "goalTitle": "Mục tiêu mỗi ngày",
+    "goalHint": "Bạn muốn uống bao nhiêu nước mỗi ngày?",
+    "useSuggested": "Dùng {{ml}} ml (theo hồ sơ của bạn)",
+    "fillProfile": "Điền hồ sơ để được gợi ý",
+    "disclaimer": "Khoảng 35 ml cho mỗi kg cân nặng là mức tham khảo phổ biến cho người lớn khoẻ mạnh. Nhu cầu thay đổi khi trời nóng, tập luyện, mang thai hay có bệnh; hãy hỏi bác sĩ nếu chưa chắc."
   }
 }

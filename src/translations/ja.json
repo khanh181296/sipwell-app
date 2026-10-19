@@ -17,7 +17,7 @@
     "servings_other": "{{count}}人分"
   },
   "tabs": {
-    "home": "ホーム",
+    "home": "今日",
     "settings": "設定"
   },
   "settings": {
@@ -53,8 +53,8 @@
     "deleteDataMessage": "この端末に保存されたお気に入り、履歴、献立、リスト、カロリー情報、設定が削除されます。元に戻せません。"
   },
   "reminders": {
-    "title": "{{app}} ✨",
-    "body": "今日の時間です。タップして開きましょう。"
+    "title": "お水の時間です 💧",
+    "body": "ひと口で気分すっきり。タップして記録。"
   },
   "validation": {
     "required": "必須項目です"
@@ -202,5 +202,21 @@
     "breakfast": "朝ごはん",
     "lunch": "昼ごはん",
     "dinner": "夜ごはん"
+  },
+  "water": {
+    "title": "今日",
+    "streak_one": "{{count}}日連続",
+    "streak_other": "{{count}}日連続",
+    "left": "あと{{ml}}ml",
+    "done": "目標達成！すごい 💙",
+    "add": "{{ml}}ml追加",
+    "undo": "最後の記録を取り消す",
+    "week": "過去7日間",
+    "goalLink": "1日の目標：{{ml}}ml",
+    "goalTitle": "1日の目標",
+    "goalHint": "1日にどれくらい水を飲みたいですか？",
+    "useSuggested": "{{ml}}mlにする（プロフィールから）",
+    "fillProfile": "プロフィールを入力すると提案します",
+    "disclaimer": "体重1kgあたり約35mlは健康な大人の一般的な目安です。暑さ、運動、妊娠、体調によって変わるので、不安なときは医師に相談してください。"
   }
 }

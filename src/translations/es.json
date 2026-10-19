@@ -18,7 +18,7 @@
     "servings_other": "{{count}} porciones"
   },
   "tabs": {
-    "home": "Inicio",
+    "home": "Hoy",
     "settings": "Ajustes"
   },
   "settings": {
@@ -54,8 +54,8 @@
     "deleteDataMessage": "Se borrarán de este teléfono tus favoritos, historial, menú, listas, perfil de calorías y ajustes. No se puede deshacer."
   },
   "reminders": {
-    "title": "{{app}} ✨",
-    "body": "Es tu momento del día. Toca para abrir."
+    "title": "Hora de beber agua 💧",
+    "body": "Unos sorbos te mantienen fresco. Toca para registrarlo."
   },
   "validation": {
     "required": "Este campo es obligatorio"
@@ -203,5 +203,21 @@
     "breakfast": "Desayuno",
     "lunch": "Almuerzo",
     "dinner": "Cena"
+  },
+  "water": {
+    "title": "Hoy",
+    "streak_one": "Racha de {{count}} día",
+    "streak_other": "Racha de {{count}} días",
+    "left": "Faltan {{ml}} ml",
+    "done": "¡Meta cumplida! Muy bien 💙",
+    "add": "Añadir {{ml}} ml",
+    "undo": "Deshacer la última bebida",
+    "week": "Últimos 7 días",
+    "goalLink": "Meta diaria: {{ml}} ml",
+    "goalTitle": "Meta diaria",
+    "goalHint": "¿Cuánta agua quieres beber cada día?",
+    "useSuggested": "Usar {{ml}} ml (según tu perfil)",
+    "fillProfile": "Completa tu perfil para una sugerencia",
+    "disclaimer": "Unos 35 ml por kg es una referencia común para adultos sanos. Las necesidades cambian con el calor, el ejercicio, el embarazo y la salud; consulta a un médico si tienes dudas."
   }
 }

@@ -18,7 +18,7 @@
     "servings_other": "{{count}} servings"
   },
   "tabs": {
-    "home": "Home",
+    "home": "Today",
     "settings": "Settings"
   },
   "settings": {
@@ -54,8 +54,8 @@
     "deleteDataMessage": "This erases your favorites, history, menu, lists, calorie profile and settings from this phone. It cannot be undone."
   },
   "reminders": {
-    "title": "{{app}} ✨",
-    "body": "Your daily moment is ready. Tap to open."
+    "title": "Time for some water 💧",
+    "body": "A few sips keep you fresh. Tap to log it."
   },
   "validation": {
     "required": "This field is required"
@@ -203,5 +203,21 @@
     "breakfast": "Breakfast",
     "lunch": "Lunch",
     "dinner": "Dinner"
+  },
+  "water": {
+    "title": "Today",
+    "streak_one": "{{count}} day streak",
+    "streak_other": "{{count}} day streak",
+    "left": "{{ml}} ml to go",
+    "done": "Goal reached! Great job 💙",
+    "add": "Add {{ml}} ml",
+    "undo": "Undo last drink",
+    "week": "Last 7 days",
+    "goalLink": "Daily goal: {{ml}} ml",
+    "goalTitle": "Daily goal",
+    "goalHint": "How much water do you want to drink each day?",
+    "useSuggested": "Use {{ml}} ml (from your profile)",
+    "fillProfile": "Fill in your profile for a suggestion",
+    "disclaimer": "About 35 ml per kg is a common guideline for healthy adults. Needs change with heat, exercise, pregnancy and health conditions; ask a doctor if unsure."
   }
 }

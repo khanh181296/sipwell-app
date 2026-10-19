@@ -17,7 +17,7 @@
     "servings_other": "{{count}}인분"
   },
   "tabs": {
-    "home": "홈",
+    "home": "오늘",
     "settings": "설정"
   },
   "settings": {
@@ -53,8 +53,8 @@
     "deleteDataMessage": "이 휴대폰에 저장된 즐겨찾기, 기록, 식단, 목록, 칼로리 정보, 설정이 삭제되며 되돌릴 수 없어요."
   },
   "reminders": {
-    "title": "{{app}} ✨",
-    "body": "오늘의 시간이에요. 눌러서 열어 보세요."
+    "title": "물 마실 시간이에요 💧",
+    "body": "몇 모금이면 상쾌해져요. 눌러서 기록하세요."
   },
   "validation": {
     "required": "필수 입력 항목이에요"
@@ -202,5 +202,21 @@
     "breakfast": "아침",
     "lunch": "점심",
     "dinner": "저녁"
+  },
+  "water": {
+    "title": "오늘",
+    "streak_one": "{{count}}일 연속",
+    "streak_other": "{{count}}일 연속",
+    "left": "{{ml}}ml 남았어요",
+    "done": "목표 달성! 잘했어요 💙",
+    "add": "{{ml}}ml 추가",
+    "undo": "마지막 기록 취소",
+    "week": "최근 7일",
+    "goalLink": "하루 목표: {{ml}}ml",
+    "goalTitle": "하루 목표",
+    "goalHint": "하루에 물을 얼마나 마시고 싶나요?",
+    "useSuggested": "{{ml}}ml 사용 (프로필 기준)",
+    "fillProfile": "프로필을 입력하면 추천해 드려요",
+    "disclaimer": "체중 1kg당 약 35ml는 건강한 성인에게 흔히 쓰이는 기준이에요. 더위, 운동, 임신, 건강 상태에 따라 달라지니 확실하지 않으면 의사와 상담하세요."
   }
 }

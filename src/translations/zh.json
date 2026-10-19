@@ -17,7 +17,7 @@
     "servings_other": "{{count}} 人份"
   },
   "tabs": {
-    "home": "首页",
+    "home": "今天",
     "settings": "设置"
   },
   "settings": {
@@ -53,8 +53,8 @@
     "deleteDataMessage": "这会从本机删除你的收藏、记录、菜单、清单、热量资料和设置，且无法恢复。"
   },
   "reminders": {
-    "title": "{{app}} ✨",
-    "body": "你的每日时刻到了，点击打开。"
+    "title": "该喝水啦 💧",
+    "body": "喝几口，精神好。点击记录。"
   },
   "validation": {
     "required": "此项为必填"
@@ -202,5 +202,21 @@
     "breakfast": "早餐",
     "lunch": "午餐",
     "dinner": "晚餐"
+  },
+  "water": {
+    "title": "今天",
+    "streak_one": "连续 {{count}} 天",
+    "streak_other": "连续 {{count}} 天",
+    "left": "还差 {{ml}} 毫升",
+    "done": "目标达成！真棒 💙",
+    "add": "添加 {{ml}} 毫升",
+    "undo": "撤销上一次",
+    "week": "最近 7 天",
+    "goalLink": "每日目标：{{ml}} 毫升",
+    "goalTitle": "每日目标",
+    "goalHint": "你每天想喝多少水？",
+    "useSuggested": "使用 {{ml}} 毫升（根据你的资料）",
+    "fillProfile": "填写个人资料以获得建议",
+    "disclaimer": "每公斤体重约 35 毫升是健康成年人常用的参考量。天气炎热、运动、怀孕或身体状况都会改变需求，如不确定请咨询医生。"
   }
 }

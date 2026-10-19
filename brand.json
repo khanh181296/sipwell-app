@@ -1,16 +1,13 @@
 {
-  "name": "Wellbits App",
-  "slug": "wellbits-app",
-  "scheme": "wellbits-app",
-  "package": "com.khanhduc.wellbitsapp",
-  "color": "#FF7E55",
-  "emoji": "✨",
-  "reminderTimes": [
-    "09:00",
-    "20:00"
-  ],
+  "name": "Sipwell",
+  "slug": "sipwell",
+  "scheme": "sipwell",
+  "package": "com.khanhduc.sipwell",
+  "color": "#4DB6F5",
+  "emoji": "💧",
+  "reminderTimes": ["09:00", "11:00", "14:00", "16:00", "19:00"],
   "tabEmoji": {
-    "index": "🏠",
+    "index": "💧",
     "settings": "⚙️"
   }
 }

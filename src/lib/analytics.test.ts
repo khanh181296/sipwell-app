@@ -5,10 +5,10 @@ describe('analytics', () => {
     const provider = { track: jest.fn(), screen: jest.fn(), identify: jest.fn() }
     setAnalyticsProvider(provider)
 
-    analytics.track({ name: 'wheel_spin', meal: 'lunch' })
+    analytics.track({ name: 'body_profile_saved', child: false })
     analytics.screen('/notes')
 
-    expect(provider.track).toHaveBeenCalledWith('wheel_spin', { meal: 'lunch' })
+    expect(provider.track).toHaveBeenCalledWith('body_profile_saved', { child: false })
     expect(provider.screen).toHaveBeenCalledWith('/notes')
   })
 })
