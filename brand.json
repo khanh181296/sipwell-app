@@ -8,6 +8,8 @@
   "reminderTimes": ["09:00", "11:00", "14:00", "16:00", "19:00"],
   "tabEmoji": {
     "index": "💧",
+    "stats": "📊",
+    "remind": "⏰",
     "settings": "⚙️"
   }
 }

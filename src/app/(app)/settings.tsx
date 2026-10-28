@@ -7,7 +7,6 @@ import {
   GeneralSection,
   LanguageItem,
   PrivacyItem,
-  RemindersItem,
 } from '@/features/settings'
 
 export default function SettingsScreen() {
@@ -21,7 +20,6 @@ export default function SettingsScreen() {
       <Card>
         <LanguageItem />
         <Divider className="ml-12" />
-        <RemindersItem />
         <PrivacyItem />
       </Card>
       <AboutSection />

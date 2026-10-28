@@ -1,3 +1,3 @@
 export * from './calc'
-export { Cup } from './components/cup'
+export { Cup, type CupMood, moodFor } from './components/cup'
 export { useWaterStore, type WaterBody } from './store'

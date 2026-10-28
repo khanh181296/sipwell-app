@@ -18,7 +18,9 @@
   },
   "tabs": {
     "home": "今天",
-    "settings": "设置"
+    "settings": "设置",
+    "stats": "统计",
+    "remind": "提醒"
   },
   "settings": {
     "title": "设置",
@@ -226,5 +228,32 @@
     "enterWeight": "输入体重，获取专属推荐。",
     "orPick": "或自己选择目标",
     "saveGoal": "保存每天 {{ml}} ml"
+  },
+  "stats": {
+    "title": "统计 📊",
+    "days_one": "{{count}} 天",
+    "days_other": "{{count}} 天",
+    "average": "日均",
+    "met": "达标天数",
+    "streak": "当前连续",
+    "best": "最长连续",
+    "chart": "每日饮水",
+    "goalLine": "目标 {{ml}} ml",
+    "today": "今天的记录",
+    "remove": "删除这条记录",
+    "empty": "今天还没有记录。"
+  },
+  "remind": {
+    "title": "提醒 ⏰",
+    "toggle": "喝水提醒",
+    "summary_one": "每天 {{count}} 次，每 {{hours}} 小时",
+    "summary_other": "每天 {{count}} 次，每 {{hours}} 小时",
+    "webHint": "提醒在手机应用中可用。",
+    "wake": "我一般几点起床",
+    "sleep": "我一般几点睡觉",
+    "every": "提醒间隔",
+    "hours": "{{hours}} 小时",
+    "preview": "你的提醒",
+    "smart": "今天达标后，当天剩下的时间不再提醒，明天照常提醒。"
   }
 }

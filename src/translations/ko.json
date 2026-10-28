@@ -18,7 +18,9 @@
   },
   "tabs": {
     "home": "오늘",
-    "settings": "설정"
+    "settings": "설정",
+    "stats": "통계",
+    "remind": "알림"
   },
   "settings": {
     "title": "설정",
@@ -226,5 +228,32 @@
     "enterWeight": "몸무게를 입력하면 맞춤 목표를 알려 드려요.",
     "orPick": "또는 직접 고르기",
     "saveGoal": "하루 {{ml}}ml로 저장"
+  },
+  "stats": {
+    "title": "내 통계 📊",
+    "days_one": "{{count}}일",
+    "days_other": "{{count}}일",
+    "average": "하루 평균",
+    "met": "목표 달성일",
+    "streak": "현재 연속",
+    "best": "최장 연속",
+    "chart": "하루 물 섭취",
+    "goalLine": "목표 {{ml}}ml",
+    "today": "오늘 마신 기록",
+    "remove": "이 기록 삭제",
+    "empty": "오늘은 아직 기록이 없어요."
+  },
+  "remind": {
+    "title": "알림 ⏰",
+    "toggle": "물 마시기 알림",
+    "summary_one": "하루 {{count}}번, {{hours}}시간마다",
+    "summary_other": "하루 {{count}}번, {{hours}}시간마다",
+    "webHint": "알림은 휴대폰 앱에서 작동해요.",
+    "wake": "보통 일어나는 시간",
+    "sleep": "보통 자는 시간",
+    "every": "알림 간격",
+    "hours": "{{hours}}시간",
+    "preview": "내 알림 일정",
+    "smart": "오늘 목표를 채우면 남은 시간엔 알리지 않고, 내일 다시 알려 드려요."
   }
 }

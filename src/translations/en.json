@@ -19,7 +19,9 @@
   },
   "tabs": {
     "home": "Today",
-    "settings": "Settings"
+    "settings": "Settings",
+    "stats": "Stats",
+    "remind": "Remind"
   },
   "settings": {
     "title": "Settings",
@@ -227,5 +229,32 @@
     "enterWeight": "Enter your weight to get a personal suggestion.",
     "orPick": "Or pick a goal",
     "saveGoal": "Save {{ml}} ml a day"
+  },
+  "stats": {
+    "title": "Your stats 📊",
+    "days_one": "{{count}} day",
+    "days_other": "{{count}} days",
+    "average": "Average a day",
+    "met": "Days on goal",
+    "streak": "Current streak",
+    "best": "Best streak",
+    "chart": "Daily water",
+    "goalLine": "Goal {{ml}} ml",
+    "today": "Today's drinks",
+    "remove": "Remove this drink",
+    "empty": "Nothing logged yet today."
+  },
+  "remind": {
+    "title": "Reminders ⏰",
+    "toggle": "Water reminders",
+    "summary_one": "{{count}} reminder a day, every {{hours}} h",
+    "summary_other": "{{count}} reminders a day, every {{hours}} h",
+    "webHint": "Reminders work in the phone app.",
+    "wake": "I wake up around",
+    "sleep": "I go to bed around",
+    "every": "Remind me every",
+    "hours": "{{hours}} h",
+    "preview": "Your reminders",
+    "smart": "Once you reach today's goal, the rest of today stays quiet. Reminders start again tomorrow."
   }
 }

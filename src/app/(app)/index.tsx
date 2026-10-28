@@ -7,8 +7,10 @@ import { Pressable, View } from 'react-native'
 
 import { Confetti, CountUp } from '@/components/motion'
 import { Button, Screen, Text } from '@/components/ui'
+import { appReminders, useAppStore } from '@/features/app'
 import { Cup, dayTotal, lastDays, QUICK_ADD_ML, streak, useWaterStore } from '@/features/water'
 import { analytics } from '@/lib/analytics'
+import { scheduleReminders } from '@/lib/reminders'
 import { playEffect } from '@/lib/sound'
 import { localDateKey } from '@/lib/utils'
 
@@ -34,6 +36,8 @@ export default function HomeScreen() {
       void Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success)
       playEffect('win')
       setBurst((value) => value + 1)
+      // Goal reached: keep the rest of today quiet
+      if (useAppStore.getState().remindersEnabled) void scheduleReminders(appReminders())
     }
   }
 

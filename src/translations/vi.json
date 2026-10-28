@@ -19,7 +19,9 @@
   },
   "tabs": {
     "home": "Hôm nay",
-    "settings": "Cài đặt"
+    "settings": "Cài đặt",
+    "stats": "Thống kê",
+    "remind": "Nhắc nhở"
   },
   "settings": {
     "title": "Cài đặt",
@@ -227,5 +229,32 @@
     "enterWeight": "Nhập cân nặng để nhận gợi ý riêng cho bạn.",
     "orPick": "Hoặc tự chọn mục tiêu",
     "saveGoal": "Lưu {{ml}} ml mỗi ngày"
+  },
+  "stats": {
+    "title": "Thống kê 📊",
+    "days_one": "{{count}} ngày",
+    "days_other": "{{count}} ngày",
+    "average": "Trung bình mỗi ngày",
+    "met": "Ngày đủ nước",
+    "streak": "Chuỗi hiện tại",
+    "best": "Chuỗi dài nhất",
+    "chart": "Nước mỗi ngày",
+    "goalLine": "Mục tiêu {{ml}} ml",
+    "today": "Các lần uống hôm nay",
+    "remove": "Xoá lần uống này",
+    "empty": "Hôm nay chưa ghi lần uống nào."
+  },
+  "remind": {
+    "title": "Nhắc nhở ⏰",
+    "toggle": "Nhắc uống nước",
+    "summary_one": "{{count}} lần mỗi ngày, cách {{hours}} tiếng",
+    "summary_other": "{{count}} lần mỗi ngày, cách {{hours}} tiếng",
+    "webHint": "Nhắc nhở hoạt động trên app điện thoại.",
+    "wake": "Tôi thường thức dậy lúc",
+    "sleep": "Tôi thường đi ngủ lúc",
+    "every": "Nhắc tôi mỗi",
+    "hours": "{{hours}} tiếng",
+    "preview": "Lịch nhắc của bạn",
+    "smart": "Khi đã uống đủ mục tiêu hôm nay, app sẽ ngừng nhắc phần còn lại của ngày. Ngày mai nhắc lại như bình thường."
   }
 }

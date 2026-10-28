@@ -19,7 +19,9 @@
   },
   "tabs": {
     "home": "Hoy",
-    "settings": "Ajustes"
+    "settings": "Ajustes",
+    "stats": "Datos",
+    "remind": "Avisos"
   },
   "settings": {
     "title": "Ajustes",
@@ -227,5 +229,32 @@
     "enterWeight": "Introduce tu peso para recibir una sugerencia personal.",
     "orPick": "O elige un objetivo",
     "saveGoal": "Guardar {{ml}} ml al día"
+  },
+  "stats": {
+    "title": "Tus datos 📊",
+    "days_one": "{{count}} día",
+    "days_other": "{{count}} días",
+    "average": "Media al día",
+    "met": "Días con objetivo",
+    "streak": "Racha actual",
+    "best": "Mejor racha",
+    "chart": "Agua al día",
+    "goalLine": "Objetivo {{ml}} ml",
+    "today": "Lo de hoy",
+    "remove": "Quitar esta bebida",
+    "empty": "Aún no has apuntado nada hoy."
+  },
+  "remind": {
+    "title": "Avisos ⏰",
+    "toggle": "Avisos para beber agua",
+    "summary_one": "{{count}} aviso al día, cada {{hours}} h",
+    "summary_other": "{{count}} avisos al día, cada {{hours}} h",
+    "webHint": "Los avisos funcionan en la app del móvil.",
+    "wake": "Me despierto sobre las",
+    "sleep": "Me acuesto sobre las",
+    "every": "Avísame cada",
+    "hours": "{{hours}} h",
+    "preview": "Tus avisos",
+    "smart": "Cuando llegues al objetivo de hoy, no habrá más avisos hasta mañana."
   }
 }

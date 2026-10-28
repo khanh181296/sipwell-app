@@ -18,7 +18,9 @@
   },
   "tabs": {
     "home": "今日",
-    "settings": "設定"
+    "settings": "設定",
+    "stats": "記録",
+    "remind": "通知"
   },
   "settings": {
     "title": "設定",
@@ -226,5 +228,32 @@
     "enterWeight": "体重を入力すると、あなたに合った目標をおすすめします。",
     "orPick": "または目標を選ぶ",
     "saveGoal": "1日{{ml}}mlで保存"
+  },
+  "stats": {
+    "title": "記録 📊",
+    "days_one": "{{count}}日",
+    "days_other": "{{count}}日",
+    "average": "1日の平均",
+    "met": "目標達成日",
+    "streak": "現在の連続",
+    "best": "最長連続",
+    "chart": "毎日の水分",
+    "goalLine": "目標 {{ml}}ml",
+    "today": "今日飲んだ記録",
+    "remove": "この記録を削除",
+    "empty": "今日はまだ記録がありません。"
+  },
+  "remind": {
+    "title": "通知 ⏰",
+    "toggle": "水分補給の通知",
+    "summary_one": "1日{{count}}回、{{hours}}時間ごと",
+    "summary_other": "1日{{count}}回、{{hours}}時間ごと",
+    "webHint": "通知はスマホアプリで使えます。",
+    "wake": "起きる時間",
+    "sleep": "寝る時間",
+    "every": "通知の間隔",
+    "hours": "{{hours}}時間",
+    "preview": "あなたの通知",
+    "smart": "今日の目標を達成したら、その日の残りは通知しません。明日またお知らせします。"
   }
 }

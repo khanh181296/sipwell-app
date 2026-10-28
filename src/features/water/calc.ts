@@ -61,3 +61,45 @@ export function lastDays(log: DrinkLog, days = 7, now = new Date()) {
     return { key, date, ml: dayTotal(log, key) }
   })
 }
+
+/** Longest run of days that reached the goal, anywhere in the log */
+export function bestStreak(log: DrinkLog, goal: number) {
+  const days = Object.keys(log).sort()
+  let best = 0
+  let run = 0
+  let previous: Date | null = null
+  for (const key of days) {
+    const [y, m, d] = key.split('-').map(Number)
+    const date = new Date(y!, m! - 1, d!)
+    const met = dayTotal(log, key) >= goal
+    const next = previous && Math.round((date.getTime() - previous.getTime()) / 86_400_000) === 1
+    run = met ? (next ? run + 1 : 1) : 0
+    best = Math.max(best, run)
+    previous = date
+  }
+  return best
+}
+
+export type ReminderPlan = { start: string; end: string; everyMinutes: number }
+export const DEFAULT_REMINDER_PLAN: ReminderPlan = {
+  start: '08:00',
+  end: '21:00',
+  everyMinutes: 120,
+}
+export const REMINDER_STARTS = ['06:00', '07:00', '08:00', '09:00', '10:00'] as const
+export const REMINDER_ENDS = ['19:00', '20:00', '21:00', '22:00', '23:00'] as const
+export const REMINDER_INTERVALS = [60, 90, 120, 180] as const
+
+const toMinutes = (time: string) => {
+  const [h = 0, m = 0] = time.split(':').map(Number)
+  return h * 60 + m
+}
+const toTime = (minutes: number) =>
+  `${String(Math.floor(minutes / 60)).padStart(2, '0')}:${String(minutes % 60).padStart(2, '0')}`
+
+/** Reminder times ("HH:MM") from wake-up to bedtime at a fixed interval */
+export function reminderTimes({ start, end, everyMinutes }: ReminderPlan) {
+  const times: string[] = []
+  for (let at = toMinutes(start); at <= toMinutes(end); at += everyMinutes) times.push(toTime(at))
+  return times
+}

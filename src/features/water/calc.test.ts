@@ -1,4 +1,5 @@
-import { dayTotal, goalFromBody, lastDays, streak } from './calc'
+import { bestStreak, dayTotal, goalFromBody, lastDays, reminderTimes, streak } from './calc'
+import { moodFor } from './components/cup'
 
 const at = (day: string, ml: number) => ({ id: day + ml, ml, at: 0 })
 
@@ -25,6 +26,40 @@ describe('water', () => {
     expect(streak(log, 2000, new Date(2026, 9, 19, 12))).toBe(2)
     expect(lastDays(log, 3, new Date(2026, 9, 19, 12)).map((day) => day.ml)).toEqual([
       2000, 2100, 300,
+    ])
+  })
+
+  it('changes the cup face with the share of the goal', () => {
+    expect(moodFor(400 / 2000)).toBe('thirsty')
+    expect(moodFor(500 / 2000)).toBe('meh')
+    expect(moodFor(1300 / 2000)).toBe('happy')
+    expect(moodFor(2000 / 2000)).toBe('full')
+  })
+
+  it('finds the longest streak of days that met the goal', () => {
+    const log = {
+      '2026-10-01': [at('a', 2000)],
+      '2026-10-02': [at('b', 2000)],
+      '2026-10-03': [at('c', 2000)],
+      '2026-10-05': [at('d', 2000)],
+      '2026-10-06': [at('e', 500)],
+    }
+    expect(bestStreak(log, 2000)).toBe(3)
+  })
+
+  it('spreads reminders from wake-up to bedtime', () => {
+    expect(reminderTimes({ start: '08:00', end: '21:00', everyMinutes: 120 })).toEqual([
+      '08:00',
+      '10:00',
+      '12:00',
+      '14:00',
+      '16:00',
+      '18:00',
+      '20:00',
+    ])
+    expect(reminderTimes({ start: '07:00', end: '09:00', everyMinutes: 90 })).toEqual([
+      '07:00',
+      '08:30',
     ])
   })
 })

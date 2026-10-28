@@ -5,9 +5,10 @@ import Animated, {
   useAnimatedStyle,
   useSharedValue,
   withRepeat,
+  withSequence,
   withTiming,
 } from 'react-native-reanimated'
-import Svg, { Path } from 'react-native-svg'
+import Svg, { Circle, Path } from 'react-native-svg'
 
 const WIDTH = 190
 const HEIGHT = 230
@@ -67,7 +68,6 @@ export function Cup({ progress }: { progress: number }) {
     })
   }, [progress, fill])
   const water = useAnimatedStyle(() => ({ height: `${fill.value * 100}%` }))
-  const full = progress >= 1
 
   return (
     <View
@@ -95,37 +95,97 @@ export function Cup({ progress }: { progress: number }) {
           </>
         )}
       </Animated.View>
-      <View
-        style={{
-          position: 'absolute',
-          left: 0,
-          right: 0,
-          top: HEIGHT * 0.48,
-          alignItems: 'center',
-        }}
-      >
-        <View style={{ flexDirection: 'row', gap: 34 }}>
-          <View style={eye} />
-          <View style={eye} />
-        </View>
-        <View
-          style={{
-            marginTop: 8,
-            width: full ? 34 : 24,
-            height: full ? 16 : 10,
-            borderBottomLeftRadius: 20,
-            borderBottomRightRadius: 20,
-            backgroundColor: '#4A2E22',
-          }}
-        />
-        <View style={{ position: 'absolute', top: 14, flexDirection: 'row', gap: 70 }}>
-          <View style={cheek} />
-          <View style={cheek} />
-        </View>
-      </View>
+      <Face mood={moodFor(progress)} />
     </View>
   )
 }
 
-const eye = { width: 14, height: 14, borderRadius: 7, backgroundColor: '#4A2E22' }
-const cheek = { width: 14, height: 9, borderRadius: 5, backgroundColor: '#FFB3A7' }
+export type CupMood = 'thirsty' | 'meh' | 'happy' | 'full'
+
+/** How the cup feels about the share of the goal drunk so far */
+export function moodFor(progress: number): CupMood {
+  if (progress >= 1) return 'full'
+  if (progress >= 0.6) return 'happy'
+  if (progress >= 0.25) return 'meh'
+  return 'thirsty'
+}
+
+const INK = '#4A2E22'
+const MOUTH: Record<CupMood, string> = {
+  thirsty: 'M14 16 Q24 6 34 16',
+  meh: 'M15 11 L33 11',
+  happy: 'M13 7 Q24 18 35 7',
+  full: 'M10 5 Q24 24 38 5 Z',
+}
+
+function Face({ mood }: { mood: CupMood }) {
+  const scale = useSharedValue(1)
+  useEffect(() => {
+    scale.value = withSequence(
+      withTiming(1.12, { duration: 140 }),
+      withTiming(1, { duration: 220 }),
+    )
+  }, [mood, scale])
+  const style = useAnimatedStyle(() => ({ transform: [{ scale: scale.value }] }))
+
+  return (
+    <Animated.View
+      pointerEvents="none"
+      style={[
+        { position: 'absolute', left: 0, right: 0, top: HEIGHT * 0.44, alignItems: 'center' },
+        style,
+      ]}
+    >
+      <Svg width={90} height={60} viewBox="0 0 90 60">
+        {mood === 'full' ? (
+          <>
+            <Path
+              d="M16 16 Q23 8 30 16"
+              stroke={INK}
+              strokeWidth={4}
+              fill="none"
+              strokeLinecap="round"
+            />
+            <Path
+              d="M60 16 Q67 8 74 16"
+              stroke={INK}
+              strokeWidth={4}
+              fill="none"
+              strokeLinecap="round"
+            />
+          </>
+        ) : (
+          <>
+            <Circle cx={23} cy={14} r={7} fill={INK} />
+            <Circle cx={67} cy={14} r={7} fill={INK} />
+            <Circle cx={25} cy={11} r={2.2} fill="#fff" />
+            <Circle cx={69} cy={11} r={2.2} fill="#fff" />
+          </>
+        )}
+        {mood === 'thirsty' && (
+          <>
+            <Path d="M14 8 L30 3" stroke={INK} strokeWidth={3} strokeLinecap="round" />
+            <Path d="M76 8 L60 3" stroke={INK} strokeWidth={3} strokeLinecap="round" />
+            <Path
+              d="M73 24 q4 7 0 10 q-4 -3 0 -10z"
+              fill="#7FCBFA"
+              stroke="#fff"
+              strokeWidth={1.5}
+            />
+          </>
+        )}
+        <Circle cx={11} cy={28} r={6} fill="#FFB3A7" />
+        <Circle cx={79} cy={28} r={6} fill="#FFB3A7" />
+        <Path
+          d={MOUTH[mood]}
+          transform="translate(21 30)"
+          stroke={INK}
+          strokeWidth={4.5}
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          fill={mood === 'full' ? INK : 'none'}
+        />
+      </Svg>
+    </Animated.View>
+  )
+}
