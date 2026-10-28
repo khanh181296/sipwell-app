@@ -84,28 +84,32 @@ export default function StatsScreen() {
         <Text variant="h3">{t('stats.today')}</Text>
         {drinks.length ? (
           drinks.map((drink, index) => (
-            <Animated.View
-              key={drink.id}
-              entering={FadeInDown.delay(Math.min(index, 6) * 40)}
-              className="flex-row items-center gap-3 border-b border-border py-2 last:border-b-0"
-            >
-              <Text className="text-xl">
-                {drink.ml >= 500 ? '🍶' : drink.ml >= 350 ? '🥤' : drink.ml >= 250 ? '🥛' : '☕'}
-              </Text>
-              <Text variant="label" className="flex-1">
-                {number(drink.ml)} ml
-              </Text>
-              <Text variant="caption" tone="muted">
-                {time(drink.at)}
-              </Text>
-              <Pressable
-                accessibilityRole="button"
-                accessibilityLabel={t('stats.remove')}
-                hitSlop={10}
-                onPress={() => remove(drink.id)}
+            <Animated.View key={drink.id} entering={FadeInDown.delay(Math.min(index, 6) * 40)}>
+              <View
+                className={
+                  index === drinks.length - 1
+                    ? 'flex-row items-center gap-3 py-2'
+                    : 'flex-row items-center gap-3 border-b border-border py-2'
+                }
               >
-                <Icon as={X} size={18} color="muted-foreground" />
-              </Pressable>
+                <Text className="text-xl">
+                  {drink.ml >= 500 ? '🍶' : drink.ml >= 350 ? '🥤' : drink.ml >= 250 ? '🥛' : '☕'}
+                </Text>
+                <Text variant="label" className="flex-1">
+                  {number(drink.ml)} ml
+                </Text>
+                <Text variant="caption" tone="muted">
+                  {time(drink.at)}
+                </Text>
+                <Pressable
+                  accessibilityRole="button"
+                  accessibilityLabel={t('stats.remove')}
+                  hitSlop={10}
+                  onPress={() => remove(drink.id)}
+                >
+                  <Icon as={X} size={18} color="muted-foreground" />
+                </Pressable>
+              </View>
             </Animated.View>
           ))
         ) : (
