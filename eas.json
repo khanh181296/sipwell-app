@@ -43,7 +43,11 @@
         "APP_ENV": "production",
         "EXPO_NO_DOTENV": "1",
         "SENTRY_DISABLE_AUTO_UPLOAD": "true",
-        "SUPPORT_EMAIL": "duckhanh181296@gmail.com"
+        "SUPPORT_EMAIL": "duckhanh181296@gmail.com",
+        "ADMOB_ANDROID_APP_ID": "ca-app-pub-2167756885523726~1682431452",
+        "ADMOB_INTERSTITIAL_ANDROID": "ca-app-pub-2167756885523726/8265905695",
+        "ADMOB_REWARDED_ANDROID": "ca-app-pub-2167756885523726/4740547473",
+        "ADMOB_BANNER_ANDROID": "ca-app-pub-2167756885523726/6511252159"
       }
     },
     "e2e": {

@@ -15,6 +15,7 @@ import {
   type WaterActivity,
   WEIGHT_RANGE_KG,
 } from '@/features/water'
+import { maybeShowInterstitial } from '@/lib/ads'
 import { analytics } from '@/lib/analytics'
 import { playEffect } from '@/lib/sound'
 
@@ -50,6 +51,7 @@ export default function GoalScreen() {
     playEffect('add')
     analytics.track({ name: 'goal_set', ml: value, fromProfile })
     router.back()
+    maybeShowInterstitial()
   }
 
   return (
