@@ -32,18 +32,13 @@
       "light": "Claro",
       "dark": "Oscuro"
     },
-    "reminders": "Recordatorios de comidas",
-    "remindersHint": "Un aviso suave a las 10:30 y a las 16:30",
+    "reminders": "Recordatorio diario",
+    "remindersHint": "Un aviso suave cada día",
     "remindersDenied": "Las notificaciones están desactivadas. Actívalas en los ajustes del teléfono.",
     "privacy": "Privacidad de anuncios",
-    "disclaimer": "Las recetas son una guía para cocinar en casa. Revisa los alérgenos y cocina bien la carne y los huevos.",
-    "units": "Unidades",
-    "unitsMetric": "Métrico (g, ml)",
-    "unitsUs": "EE. UU. (oz, tazas)",
     "premium": "{{app}} Plus",
-    "body": "Mis calorías",
     "music": "Música de fondo",
-    "musicHint": "Una melodía de cada país",
+    "musicHint": "Melodías suaves mientras usas la app",
     "effects": "Efectos de sonido",
     "licenses": "Licencias de código abierto",
     "licensesHint": "La app usa estas bibliotecas y recursos. Gracias a sus autores.",
@@ -51,7 +46,7 @@
     "terms": "Condiciones de uso",
     "deleteData": "Borrar todos mis datos",
     "deleteDataConfirm": "¿Borrar todos tus datos?",
-    "deleteDataMessage": "Se borrarán de este teléfono tus favoritos, historial, menú, listas, perfil de calorías y ajustes. No se puede deshacer."
+    "deleteDataMessage": "Todos tus datos y ajustes de este teléfono se borrarán y no se podrán recuperar."
   },
   "reminders": {
     "title": "Hora de beber agua 💧",
@@ -83,17 +78,15 @@
   },
   "premium": {
     "title": "{{app}} Plus",
-    "subtitle": "Apoya una pequeña app independiente y cocina sin interrupciones.",
+    "subtitle": "Apoya una pequeña app independiente y úsala sin anuncios.",
     "benefits": {
       "noAds": "Sin anuncios",
-      "unlimitedSpins": "Giros ilimitados",
-      "support": "Apoya nuevas recetas e idiomas"
+      "support": "Apoya nuevas funciones e idiomas"
     },
     "buy": "Obtener Plus",
     "restore": "Restaurar compra",
     "comingSoon": "Plus estará disponible cuando la app llegue a la tienda. ¡Gracias por tu paciencia!",
-    "active": "Eres miembro Plus 💛",
-    "unlimited": "Giros ilimitados con Plus"
+    "active": "Eres miembro Plus 💛"
   },
   "body": {
     "title": "Mis calorías",
@@ -169,7 +162,7 @@
   },
   "welcome": {
     "languageTitle": "Bienvenido a {{app}}",
-    "languageHint": "Pequeños hábitos diarios, de forma amable. Elige tu idioma.",
+    "languageHint": "Pequeñas herramientas para un día más fácil. Elige tu idioma.",
     "remindersHint": "Un recordatorio diario suave",
     "next": "Siguiente",
     "start": "¡Vamos!"

@@ -31,18 +31,13 @@
       "light": "浅色",
       "dark": "深色"
     },
-    "reminders": "用餐提醒",
-    "remindersHint": "在 10:30 和 16:30 轻轻提醒你",
+    "reminders": "每日提醒",
+    "remindersHint": "每天轻轻提醒",
     "remindersDenied": "通知已关闭，请在手机设置中开启。",
     "privacy": "广告隐私选项",
-    "disclaimer": "菜谱仅供家庭烹饪参考。请注意过敏原，肉类和蛋类请彻底煮熟。",
-    "units": "单位",
-    "unitsMetric": "公制（克、毫升）",
-    "unitsUs": "美制（盎司、杯）",
     "premium": "{{app}} Plus",
-    "body": "我的卡路里",
     "music": "背景音乐",
-    "musicHint": "每个国家的小旋律",
+    "musicHint": "使用应用时的轻柔音乐",
     "effects": "音效",
     "licenses": "开源许可",
     "licensesHint": "本应用使用了以下库和资源，感谢作者。",
@@ -50,7 +45,7 @@
     "terms": "使用条款",
     "deleteData": "删除我的所有数据",
     "deleteDataConfirm": "删除所有数据？",
-    "deleteDataMessage": "这会从本机删除你的收藏、记录、菜单、清单、热量资料和设置，且无法恢复。"
+    "deleteDataMessage": "这台手机上的所有数据和设置都会被删除，且无法恢复。"
   },
   "reminders": {
     "title": "该喝水啦 💧",
@@ -82,17 +77,15 @@
   },
   "premium": {
     "title": "{{app}} Plus",
-    "subtitle": "支持独立小应用，安心做饭不被打扰。",
+    "subtitle": "支持小小的独立应用，使用时不被广告打扰。",
     "benefits": {
       "noAds": "无广告",
-      "unlimitedSpins": "转盘无限次",
-      "support": "支持更多菜谱和语言"
+      "support": "支持更多新功能和语言"
     },
     "buy": "开通 Plus",
     "restore": "恢复购买",
     "comingSoon": "应用上架后即可开通 Plus，感谢耐心等待！",
-    "active": "你已是 Plus 会员 💛",
-    "unlimited": "开通 Plus 转盘无限次"
+    "active": "你已是 Plus 会员 💛"
   },
   "body": {
     "title": "我的卡路里",
@@ -168,7 +161,7 @@
   },
   "welcome": {
     "languageTitle": "欢迎来到 {{app}}",
-    "languageHint": "每天的小习惯，轻松完成。请选择语言。",
+    "languageHint": "让每天更轻松的小工具。请选择语言。",
     "remindersHint": "每天一次温柔提醒",
     "next": "下一步",
     "start": "开始吧！"

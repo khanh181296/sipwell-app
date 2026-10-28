@@ -22,7 +22,8 @@ Then:
 5. Firebase: add the Android app in the shared Firebase account, save `google-services.json`, set `GOOGLE_SERVICES_JSON` in `eas.json`.
 6. AdMob: add the app and 3 ad units, put the IDs in `eas.json` production env.
 7. Website: add `/<slug>/` (privacy, terms) to `khanh181296.github.io` and a card on the home page.
-8. Follow `docs/store/android-release.md`.
+8. Create a private GitHub repo for the app, push, and add the secrets in `docs/cicd.md`.
+9. Follow `docs/store/android-release.md`.
 
 ## What is shared
 
