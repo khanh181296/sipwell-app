@@ -1,5 +1,5 @@
 import { useTranslation } from 'react-i18next'
-import { Platform, ScrollView, View } from 'react-native'
+import { ScrollView, View } from 'react-native'
 
 import { toast } from '@/components/feedback'
 import { Chip, Screen, Switch, Text } from '@/components/ui'
@@ -50,9 +50,7 @@ export default function RemindScreen() {
             {t('remind.toggle')}
           </Text>
           <Text variant="caption" className="text-primary-foreground opacity-90">
-            {Platform.OS === 'web'
-              ? t('remind.webHint')
-              : t('remind.summary', { count: times.length, hours: hours(plan.everyMinutes) })}
+            {t('remind.summary', { count: times.length, hours: hours(plan.everyMinutes) })}
           </Text>
         </View>
         <Switch

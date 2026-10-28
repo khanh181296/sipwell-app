@@ -249,7 +249,6 @@
     "toggle": "Water reminders",
     "summary_one": "{{count}} reminder a day, every {{hours}} h",
     "summary_other": "{{count}} reminders a day, every {{hours}} h",
-    "webHint": "Reminders work in the phone app.",
     "wake": "I wake up around",
     "sleep": "I go to bed around",
     "every": "Remind me every",

@@ -249,7 +249,6 @@
     "toggle": "Avisos para beber agua",
     "summary_one": "{{count}} aviso al día, cada {{hours}} h",
     "summary_other": "{{count}} avisos al día, cada {{hours}} h",
-    "webHint": "Los avisos funcionan en la app del móvil.",
     "wake": "Me despierto sobre las",
     "sleep": "Me acuesto sobre las",
     "every": "Avísame cada",

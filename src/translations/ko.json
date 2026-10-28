@@ -248,7 +248,6 @@
     "toggle": "물 마시기 알림",
     "summary_one": "하루 {{count}}번, {{hours}}시간마다",
     "summary_other": "하루 {{count}}번, {{hours}}시간마다",
-    "webHint": "알림은 휴대폰 앱에서 작동해요.",
     "wake": "보통 일어나는 시간",
     "sleep": "보통 자는 시간",
     "every": "알림 간격",

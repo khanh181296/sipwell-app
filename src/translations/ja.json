@@ -248,7 +248,6 @@
     "toggle": "水分補給の通知",
     "summary_one": "1日{{count}}回、{{hours}}時間ごと",
     "summary_other": "1日{{count}}回、{{hours}}時間ごと",
-    "webHint": "通知はスマホアプリで使えます。",
     "wake": "起きる時間",
     "sleep": "寝る時間",
     "every": "通知の間隔",

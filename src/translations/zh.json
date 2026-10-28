@@ -248,7 +248,6 @@
     "toggle": "喝水提醒",
     "summary_one": "每天 {{count}} 次，每 {{hours}} 小时",
     "summary_other": "每天 {{count}} 次，每 {{hours}} 小时",
-    "webHint": "提醒在手机应用中可用。",
     "wake": "我一般几点起床",
     "sleep": "我一般几点睡觉",
     "every": "提醒间隔",
