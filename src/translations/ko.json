@@ -31,8 +31,8 @@
       "light": "라이트",
       "dark": "다크"
     },
-    "reminders": "매일 알림",
-    "remindersHint": "매일 살짝 알려 드려요",
+    "reminders": "물 마시기 알림",
+    "remindersHint": "9시부터 19시까지 5번 살짝 알려 드려요",
     "remindersDenied": "알림이 꺼져 있어요. 휴대폰 설정에서 켜 주세요.",
     "privacy": "광고 개인정보 설정",
     "premium": "{{app}} Plus",
@@ -48,8 +48,8 @@
     "deleteDataMessage": "이 휴대폰의 모든 데이터와 설정이 삭제되며 복구할 수 없어요."
   },
   "reminders": {
-    "title": "물 마실 시간이에요 💧",
-    "body": "몇 모금이면 상쾌해져요. 눌러서 기록하세요."
+    "title": "물 한 모금 할 시간 💧",
+    "body": "물 한 잔으로 상쾌하게. 탭해서 {{app}}에 기록하세요."
   },
   "validation": {
     "required": "필수 입력 항목이에요"
@@ -161,8 +161,8 @@
   },
   "welcome": {
     "languageTitle": "{{app}}에 오신 걸 환영해요",
-    "languageHint": "하루를 조금 더 편하게 해 주는 작은 도구. 언어를 선택하세요.",
-    "remindersHint": "하루 한 번 부드러운 알림",
+    "languageHint": "내 몸에 맞는 목표로 매일 충분히 물을 마셔요. 언어를 선택하세요.",
+    "remindersHint": "하루 중 물 마시기 알림",
     "next": "다음",
     "start": "시작해요!"
   },
@@ -208,8 +208,23 @@
     "goalLink": "하루 목표: {{ml}}ml",
     "goalTitle": "하루 목표",
     "goalHint": "하루에 물을 얼마나 마시고 싶나요?",
-    "useSuggested": "{{ml}}ml 사용 (프로필 기준)",
-    "fillProfile": "프로필을 입력하면 추천해 드려요",
-    "disclaimer": "체중 1kg당 약 35ml는 건강한 성인에게 흔히 쓰이는 기준이에요. 더위, 운동, 임신, 건강 상태에 따라 달라지니 확실하지 않으면 의사와 상담하세요."
+    "disclaimer": "추천량은 체중 1kg당 약 33ml에 활동량과 더위를 더해 계산해요. 건강한 성인을 위한 일반적인 기준이며 의학적 조언이 아니에요. 임신, 질병, 약 복용 시 필요량이 달라지니 궁금하면 의사와 상담하세요.",
+    "bodyTitle": "내 몸에 맞추기",
+    "weight": "몸무게 (kg)",
+    "weightError": "25~250kg 사이로 입력하세요",
+    "activity": "평소 활동량은 어느 정도인가요?",
+    "activities": {
+      "sedentary": "주로 앉아 있음",
+      "light": "가벼운 활동",
+      "moderate": "운동 30~60분",
+      "active": "활동량 많음"
+    },
+    "hot": "더운 날씨나 땀을 많이 흘림",
+    "hotHint": "약 500ml 추가",
+    "suggestion": "추천 목표",
+    "useSuggestion": "이 목표로 하기",
+    "enterWeight": "몸무게를 입력하면 맞춤 목표를 알려 드려요.",
+    "orPick": "또는 직접 고르기",
+    "saveGoal": "하루 {{ml}}ml로 저장"
   }
 }

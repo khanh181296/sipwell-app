@@ -32,8 +32,8 @@
       "light": "Claro",
       "dark": "Oscuro"
     },
-    "reminders": "Recordatorio diario",
-    "remindersHint": "Un aviso suave cada día",
+    "reminders": "Recordatorios de agua",
+    "remindersHint": "5 avisos suaves de 9:00 a 19:00",
     "remindersDenied": "Las notificaciones están desactivadas. Actívalas en los ajustes del teléfono.",
     "privacy": "Privacidad de anuncios",
     "premium": "{{app}} Plus",
@@ -49,8 +49,8 @@
     "deleteDataMessage": "Todos tus datos y ajustes de este teléfono se borrarán y no se podrán recuperar."
   },
   "reminders": {
-    "title": "Hora de beber agua 💧",
-    "body": "Unos sorbos te mantienen fresco. Toca para registrarlo."
+    "title": "Hora de un sorbo 💧",
+    "body": "Un vaso de agua te mantiene fresco. Toca para apuntarlo en {{app}}."
   },
   "validation": {
     "required": "Este campo es obligatorio"
@@ -162,8 +162,8 @@
   },
   "welcome": {
     "languageTitle": "Bienvenido a {{app}}",
-    "languageHint": "Pequeñas herramientas para un día más fácil. Elige tu idioma.",
-    "remindersHint": "Un recordatorio diario suave",
+    "languageHint": "Bebe suficiente agua cada día con un objetivo hecho para tu cuerpo. Elige tu idioma.",
+    "remindersHint": "Avisos suaves para beber agua",
     "next": "Siguiente",
     "start": "¡Vamos!"
   },
@@ -209,8 +209,23 @@
     "goalLink": "Meta diaria: {{ml}} ml",
     "goalTitle": "Meta diaria",
     "goalHint": "¿Cuánta agua quieres beber cada día?",
-    "useSuggested": "Usar {{ml}} ml (según tu perfil)",
-    "fillProfile": "Completa tu perfil para una sugerencia",
-    "disclaimer": "Unos 35 ml por kg es una referencia común para adultos sanos. Las necesidades cambian con el calor, el ejercicio, el embarazo y la salud; consulta a un médico si tienes dudas."
+    "disclaimer": "La sugerencia usa unos 33 ml por kg de peso, más un extra por actividad y calor. Es una pauta habitual para adultos sanos, no un consejo médico. Las necesidades cambian con el embarazo, una enfermedad o medicación; consulta a un médico si tienes dudas.",
+    "bodyTitle": "Escucha a tu cuerpo",
+    "weight": "Tu peso (kg)",
+    "weightError": "Introduce un peso entre 25 y 250 kg",
+    "activity": "¿Cuánto te mueves la mayoría de días?",
+    "activities": {
+      "sedentary": "Casi siempre sentado",
+      "light": "Actividad ligera",
+      "moderate": "Ejercicio 30–60 min",
+      "active": "Muy activo"
+    },
+    "hot": "Calor o mucho sudor",
+    "hotHint": "Añade unos 500 ml",
+    "suggestion": "Sugerido para ti",
+    "useSuggestion": "Usar este objetivo",
+    "enterWeight": "Introduce tu peso para recibir una sugerencia personal.",
+    "orPick": "O elige un objetivo",
+    "saveGoal": "Guardar {{ml}} ml al día"
   }
 }

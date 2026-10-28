@@ -4,9 +4,32 @@ export const DEFAULT_GOAL_ML = 2000
 export const GOAL_RANGE_ML = [1000, 5000] as const
 export const QUICK_ADD_ML = [150, 250, 350, 500] as const
 
-/** About 35 ml per kg of body weight, rounded to 50 ml (a common adult guideline) */
-export function goalFromWeight(weightKg: number) {
-  return Math.round((weightKg * 35) / 50) * 50
+export type WaterActivity = 'sedentary' | 'light' | 'moderate' | 'active'
+export const WATER_ACTIVITIES: readonly WaterActivity[] = [
+  'sedentary',
+  'light',
+  'moderate',
+  'active',
+]
+export const WEIGHT_RANGE_KG = [25, 250] as const
+
+/** Extra water for daily exercise and sweating, on top of the weight-based base */
+const ACTIVITY_EXTRA_ML: Record<WaterActivity, number> = {
+  sedentary: 0,
+  light: 250,
+  moderate: 500,
+  active: 750,
+}
+const HOT_EXTRA_ML = 500
+
+/**
+ * Daily suggestion from the body: about 33 ml per kg, plus extra for activity and hot weather,
+ * rounded to 50 ml and kept inside the goal range. A common adult guideline, not medical advice.
+ */
+export function goalFromBody(weightKg: number, activity: WaterActivity = 'sedentary', hot = false) {
+  const ml = weightKg * 33 + ACTIVITY_EXTRA_ML[activity] + (hot ? HOT_EXTRA_ML : 0)
+  const rounded = Math.round(ml / 50) * 50
+  return Math.min(GOAL_RANGE_ML[1], Math.max(GOAL_RANGE_ML[0], rounded))
 }
 
 export type Drink = { id: string; ml: number; at: number }

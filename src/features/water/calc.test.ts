@@ -1,11 +1,17 @@
-import { dayTotal, goalFromWeight, lastDays, streak } from './calc'
+import { dayTotal, goalFromBody, lastDays, streak } from './calc'
 
 const at = (day: string, ml: number) => ({ id: day + ml, ml, at: 0 })
 
 describe('water', () => {
-  it('suggests about 35 ml per kg, rounded to 50 ml', () => {
-    expect(goalFromWeight(60)).toBe(2100)
-    expect(goalFromWeight(73)).toBe(2550)
+  it('suggests about 33 ml per kg plus activity and heat, rounded to 50 ml', () => {
+    expect(goalFromBody(60)).toBe(2000)
+    expect(goalFromBody(73, 'moderate')).toBe(2900)
+    expect(goalFromBody(60, 'active', true)).toBe(3250)
+  })
+
+  it('keeps the suggestion inside the goal range', () => {
+    expect(goalFromBody(25)).toBe(1000)
+    expect(goalFromBody(200, 'active', true)).toBe(5000)
   })
 
   it('totals a day and counts the goal streak', () => {

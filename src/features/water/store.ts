@@ -4,12 +4,16 @@ import { createJSONStorage, persist } from 'zustand/middleware'
 import { zustandStorage } from '@/lib/storage'
 import { localDateKey } from '@/lib/utils'
 
-import { DEFAULT_GOAL_ML, type DrinkLog } from './calc'
+import { DEFAULT_GOAL_ML, type DrinkLog, type WaterActivity } from './calc'
+
+export type WaterBody = { weightKg?: number; activity: WaterActivity; hot: boolean }
 
 type WaterState = {
   goalMl: number
   log: DrinkLog
+  body: WaterBody
   setGoal: (ml: number) => void
+  setBody: (body: WaterBody) => void
   add: (ml: number, now?: Date) => void
   /** Removes today's last drink */
   undo: (now?: Date) => void
@@ -20,7 +24,9 @@ export const useWaterStore = create<WaterState>()(
     (set, get) => ({
       goalMl: DEFAULT_GOAL_ML,
       log: {},
+      body: { activity: 'sedentary', hot: false },
       setGoal: (goalMl) => set({ goalMl }),
+      setBody: (body) => set({ body }),
       add: (ml, now = new Date()) => {
         const day = localDateKey(now)
         const drinks = get().log[day] ?? []

@@ -31,8 +31,8 @@
       "light": "ライト",
       "dark": "ダーク"
     },
-    "reminders": "毎日のリマインダー",
-    "remindersHint": "毎日そっとお知らせ",
+    "reminders": "水分補給リマインダー",
+    "remindersHint": "9時から19時まで5回そっとお知らせ",
     "remindersDenied": "通知がオフです。端末の設定でオンにしてください。",
     "privacy": "広告のプライバシー設定",
     "premium": "{{app}} Plus",
@@ -48,8 +48,8 @@
     "deleteDataMessage": "この端末のすべてのデータと設定が削除され、元に戻せません。"
   },
   "reminders": {
-    "title": "お水の時間です 💧",
-    "body": "ひと口で気分すっきり。タップして記録。"
+    "title": "ひと口どうぞ 💧",
+    "body": "お水を一杯でリフレッシュ。タップして{{app}}に記録しよう。"
   },
   "validation": {
     "required": "必須項目です"
@@ -161,8 +161,8 @@
   },
   "welcome": {
     "languageTitle": "{{app}}へようこそ",
-    "languageHint": "毎日を少し楽にする小さな道具。言語を選んでください。",
-    "remindersHint": "毎日のやさしいリマインダー",
+    "languageHint": "からだに合った目標で、毎日しっかり水分補給。言語を選んでください。",
+    "remindersHint": "1日の水分補給をそっとお知らせ",
     "next": "次へ",
     "start": "はじめよう！"
   },
@@ -208,8 +208,23 @@
     "goalLink": "1日の目標：{{ml}}ml",
     "goalTitle": "1日の目標",
     "goalHint": "1日にどれくらい水を飲みたいですか？",
-    "useSuggested": "{{ml}}mlにする（プロフィールから）",
-    "fillProfile": "プロフィールを入力すると提案します",
-    "disclaimer": "体重1kgあたり約35mlは健康な大人の一般的な目安です。暑さ、運動、妊娠、体調によって変わるので、不安なときは医師に相談してください。"
+    "disclaimer": "おすすめ量は体重1kgあたり約33mlに、活動量と暑さの分を足して計算しています。健康な大人向けの一般的な目安で、医学的なアドバイスではありません。妊娠中、病気、服薬中は必要量が変わるため、迷ったら医師に相談してください。",
+    "bodyTitle": "からだに合わせる",
+    "weight": "体重（kg）",
+    "weightError": "25〜250kgの間で入力してください",
+    "activity": "ふだんの活動量は？",
+    "activities": {
+      "sedentary": "座っていることが多い",
+      "light": "軽い活動",
+      "moderate": "運動30〜60分",
+      "active": "よく動く"
+    },
+    "hot": "暑い日・汗をたくさんかく",
+    "hotHint": "約500ml追加",
+    "suggestion": "あなたへのおすすめ",
+    "useSuggestion": "この目標にする",
+    "enterWeight": "体重を入力すると、あなたに合った目標をおすすめします。",
+    "orPick": "または目標を選ぶ",
+    "saveGoal": "1日{{ml}}mlで保存"
   }
 }

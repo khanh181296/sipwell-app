@@ -31,8 +31,8 @@
       "light": "浅色",
       "dark": "深色"
     },
-    "reminders": "每日提醒",
-    "remindersHint": "每天轻轻提醒",
+    "reminders": "喝水提醒",
+    "remindersHint": "9:00 到 19:00 轻轻提醒 5 次",
     "remindersDenied": "通知已关闭，请在手机设置中开启。",
     "privacy": "广告隐私选项",
     "premium": "{{app}} Plus",
@@ -48,8 +48,8 @@
     "deleteDataMessage": "这台手机上的所有数据和设置都会被删除，且无法恢复。"
   },
   "reminders": {
-    "title": "该喝水啦 💧",
-    "body": "喝几口，精神好。点击记录。"
+    "title": "该喝口水啦 💧",
+    "body": "一杯水，神清气爽。点一下在 {{app}} 里记录。"
   },
   "validation": {
     "required": "此项为必填"
@@ -161,8 +161,8 @@
   },
   "welcome": {
     "languageTitle": "欢迎来到 {{app}}",
-    "languageHint": "让每天更轻松的小工具。请选择语言。",
-    "remindersHint": "每天一次温柔提醒",
+    "languageHint": "按身体定目标，每天喝够水。请选择语言。",
+    "remindersHint": "一天中轻轻提醒喝水",
     "next": "下一步",
     "start": "开始吧！"
   },
@@ -208,8 +208,23 @@
     "goalLink": "每日目标：{{ml}} 毫升",
     "goalTitle": "每日目标",
     "goalHint": "你每天想喝多少水？",
-    "useSuggested": "使用 {{ml}} 毫升（根据你的资料）",
-    "fillProfile": "填写个人资料以获得建议",
-    "disclaimer": "每公斤体重约 35 毫升是健康成年人常用的参考量。天气炎热、运动、怀孕或身体状况都会改变需求，如不确定请咨询医生。"
+    "disclaimer": "推荐量按每公斤体重约 33 ml 计算，再根据活动量和高温增加。这是健康成年人的常用参考，不是医疗建议。怀孕、生病或服药时需求会变化，如有疑问请咨询医生。",
+    "bodyTitle": "倾听身体",
+    "weight": "你的体重（kg）",
+    "weightError": "请输入 25 到 250 kg 之间的体重",
+    "activity": "你平时的活动量？",
+    "activities": {
+      "sedentary": "久坐为主",
+      "light": "轻度活动",
+      "moderate": "运动 30–60 分钟",
+      "active": "活动量大"
+    },
+    "hot": "天气炎热或出汗多",
+    "hotHint": "增加约 500 ml",
+    "suggestion": "为你推荐",
+    "useSuggestion": "使用这个目标",
+    "enterWeight": "输入体重，获取专属推荐。",
+    "orPick": "或自己选择目标",
+    "saveGoal": "保存每天 {{ml}} ml"
   }
 }

@@ -32,8 +32,8 @@
       "light": "Light",
       "dark": "Dark"
     },
-    "reminders": "Daily reminder",
-    "remindersHint": "A gentle nudge every day",
+    "reminders": "Water reminders",
+    "remindersHint": "5 gentle nudges from 9:00 to 19:00",
     "remindersDenied": "Notifications are off. Turn them on in your phone settings.",
     "privacy": "Ad privacy choices",
     "premium": "{{app}} Plus",
@@ -49,8 +49,8 @@
     "deleteDataMessage": "All your data and settings on this phone will be deleted and can't be restored."
   },
   "reminders": {
-    "title": "Time for some water 💧",
-    "body": "A few sips keep you fresh. Tap to log it."
+    "title": "Time for a sip 💧",
+    "body": "A glass of water keeps you fresh. Tap to log it in {{app}}."
   },
   "validation": {
     "required": "This field is required"
@@ -162,8 +162,8 @@
   },
   "welcome": {
     "languageTitle": "Welcome to {{app}}",
-    "languageHint": "Small tools that make every day easier. Pick your language.",
-    "remindersHint": "A gentle daily reminder",
+    "languageHint": "Drink enough water every day with a goal that fits your body. Pick your language.",
+    "remindersHint": "Gentle water nudges through the day",
     "next": "Next",
     "start": "Let’s go!"
   },
@@ -209,8 +209,23 @@
     "goalLink": "Daily goal: {{ml}} ml",
     "goalTitle": "Daily goal",
     "goalHint": "How much water do you want to drink each day?",
-    "useSuggested": "Use {{ml}} ml (from your profile)",
-    "fillProfile": "Fill in your profile for a suggestion",
-    "disclaimer": "About 35 ml per kg is a common guideline for healthy adults. Needs change with heat, exercise, pregnancy and health conditions; ask a doctor if unsure."
+    "disclaimer": "The suggestion uses about 33 ml per kg of body weight, plus extra for activity and heat. It is a common guideline for healthy adults, not medical advice. Needs change with pregnancy, illness or medication; ask a doctor if unsure.",
+    "bodyTitle": "Listen to your body",
+    "weight": "Your weight (kg)",
+    "weightError": "Enter a weight between 25 and 250 kg",
+    "activity": "How active are you most days?",
+    "activities": {
+      "sedentary": "Mostly sitting",
+      "light": "Light activity",
+      "moderate": "Exercise 30–60 min",
+      "active": "Very active"
+    },
+    "hot": "Hot weather or sweating a lot",
+    "hotHint": "Adds about 500 ml",
+    "suggestion": "Suggested for you",
+    "useSuggestion": "Use this goal",
+    "enterWeight": "Enter your weight to get a personal suggestion.",
+    "orPick": "Or pick a goal",
+    "saveGoal": "Save {{ml}} ml a day"
   }
 }

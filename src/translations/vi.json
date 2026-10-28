@@ -32,8 +32,8 @@
       "light": "Sáng",
       "dark": "Tối"
     },
-    "reminders": "Nhắc mỗi ngày",
-    "remindersHint": "Nhắc nhẹ mỗi ngày",
+    "reminders": "Nhắc uống nước",
+    "remindersHint": "5 lần nhắc nhẹ từ 9:00 đến 19:00",
     "remindersDenied": "Thông báo đang tắt. Hãy bật lại trong cài đặt điện thoại.",
     "privacy": "Quyền riêng tư quảng cáo",
     "premium": "{{app}} Plus",
@@ -49,8 +49,8 @@
     "deleteDataMessage": "Toàn bộ dữ liệu và cài đặt trên máy này sẽ bị xoá và không khôi phục được."
   },
   "reminders": {
-    "title": "Uống nước thôi 💧",
-    "body": "Vài ngụm cho tỉnh táo. Chạm để ghi lại."
+    "title": "Uống một ngụm nào 💧",
+    "body": "Một cốc nước cho người tỉnh táo. Chạm để ghi lại trong {{app}}."
   },
   "validation": {
     "required": "Không được để trống"
@@ -162,8 +162,8 @@
   },
   "welcome": {
     "languageTitle": "Chào mừng tới {{app}}",
-    "languageHint": "Công cụ nhỏ cho mỗi ngày nhẹ nhàng hơn. Chọn ngôn ngữ của bạn.",
-    "remindersHint": "Nhắc nhẹ mỗi ngày",
+    "languageHint": "Uống đủ nước mỗi ngày với mục tiêu hợp với cơ thể bạn. Chọn ngôn ngữ của bạn.",
+    "remindersHint": "Nhắc nhẹ uống nước trong ngày",
     "next": "Tiếp tục",
     "start": "Bắt đầu thôi!"
   },
@@ -209,8 +209,23 @@
     "goalLink": "Mục tiêu mỗi ngày: {{ml}} ml",
     "goalTitle": "Mục tiêu mỗi ngày",
     "goalHint": "Bạn muốn uống bao nhiêu nước mỗi ngày?",
-    "useSuggested": "Dùng {{ml}} ml (theo hồ sơ của bạn)",
-    "fillProfile": "Điền hồ sơ để được gợi ý",
-    "disclaimer": "Khoảng 35 ml cho mỗi kg cân nặng là mức tham khảo phổ biến cho người lớn khoẻ mạnh. Nhu cầu thay đổi khi trời nóng, tập luyện, mang thai hay có bệnh; hãy hỏi bác sĩ nếu chưa chắc."
+    "disclaimer": "Gợi ý dựa trên khoảng 33 ml cho mỗi kg cân nặng, cộng thêm khi vận động và trời nóng. Đây là mức tham khảo phổ biến cho người lớn khoẻ mạnh, không phải lời khuyên y tế. Nhu cầu thay đổi khi mang thai, ốm hoặc dùng thuốc; hãy hỏi bác sĩ nếu chưa chắc.",
+    "bodyTitle": "Lắng nghe cơ thể",
+    "weight": "Cân nặng của bạn (kg)",
+    "weightError": "Nhập cân nặng từ 25 đến 250 kg",
+    "activity": "Hằng ngày bạn vận động thế nào?",
+    "activities": {
+      "sedentary": "Ngồi nhiều",
+      "light": "Vận động nhẹ",
+      "moderate": "Tập 30–60 phút",
+      "active": "Vận động nhiều"
+    },
+    "hot": "Trời nóng hoặc ra nhiều mồ hôi",
+    "hotHint": "Thêm khoảng 500 ml",
+    "suggestion": "Gợi ý cho bạn",
+    "useSuggestion": "Dùng mục tiêu này",
+    "enterWeight": "Nhập cân nặng để nhận gợi ý riêng cho bạn.",
+    "orPick": "Hoặc tự chọn mục tiêu",
+    "saveGoal": "Lưu {{ml}} ml mỗi ngày"
   }
 }
