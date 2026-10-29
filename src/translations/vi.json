@@ -48,7 +48,8 @@
     "terms": "Điều khoản sử dụng",
     "deleteData": "Xoá toàn bộ dữ liệu của tôi",
     "deleteDataConfirm": "Xoá toàn bộ dữ liệu?",
-    "deleteDataMessage": "Toàn bộ dữ liệu và cài đặt trên máy này sẽ bị xoá và không khôi phục được."
+    "deleteDataMessage": "Toàn bộ dữ liệu và cài đặt trên máy này sẽ bị xoá và không khôi phục được.",
+    "about": "Giới thiệu"
   },
   "reminders": {
     "title": "Uống một ngụm nào 💧",
@@ -255,5 +256,9 @@
     "hours": "{{hours}} tiếng",
     "preview": "Lịch nhắc của bạn",
     "smart": "Khi đã uống đủ mục tiêu hôm nay, app sẽ ngừng nhắc phần còn lại của ngày. Ngày mai nhắc lại như bình thường."
+  },
+  "about": {
+    "version": "Phiên bản {{version}}",
+    "madeBy": "Được làm với 💛 bởi Wellbits Studio"
   }
 }

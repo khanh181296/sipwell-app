@@ -47,7 +47,8 @@
     "terms": "使用条款",
     "deleteData": "删除我的所有数据",
     "deleteDataConfirm": "删除所有数据？",
-    "deleteDataMessage": "这台手机上的所有数据和设置都会被删除，且无法恢复。"
+    "deleteDataMessage": "这台手机上的所有数据和设置都会被删除，且无法恢复。",
+    "about": "关于"
   },
   "reminders": {
     "title": "该喝口水啦 💧",
@@ -254,5 +255,9 @@
     "hours": "{{hours}} 小时",
     "preview": "你的提醒",
     "smart": "今天达标后，当天剩下的时间不再提醒，明天照常提醒。"
+  },
+  "about": {
+    "version": "版本 {{version}}",
+    "madeBy": "Wellbits Studio 用 💛 打造"
   }
 }
