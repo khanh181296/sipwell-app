@@ -3,12 +3,22 @@ import { router } from 'expo-router'
 import { Undo2 } from 'lucide-react-native'
 import { useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { Pressable, View } from 'react-native'
+import { Pressable, useWindowDimensions, View } from 'react-native'
 
 import { Confetti, CountUp } from '@/components/motion'
 import { Button, Screen, Text } from '@/components/ui'
 import { appReminders, useAppStore } from '@/features/app'
-import { Cup, dayTotal, lastDays, QUICK_ADD_ML, streak, useWaterStore } from '@/features/water'
+import {
+  Cup,
+  dayTotal,
+  Droplet,
+  lastDays,
+  Ocean,
+  QUICK_ADD_ML,
+  streak,
+  useWaterStore,
+  Vessel,
+} from '@/features/water'
 import { analytics } from '@/lib/analytics'
 import { scheduleReminders } from '@/lib/reminders'
 import { playEffect } from '@/lib/sound'
@@ -20,6 +30,8 @@ export default function HomeScreen() {
   const goal = useWaterStore((state) => state.goalMl)
   const { add, undo } = useWaterStore.getState()
   const [burst, setBurst] = useState(0)
+  const [drop, setDrop] = useState(0)
+  const { width } = useWindowDimensions()
   const today = localDateKey()
   const total = dayTotal(log, today)
   const week = useMemo(() => lastDays(log), [log])
@@ -28,13 +40,14 @@ export default function HomeScreen() {
 
   const drink = (ml: number) => {
     void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light)
-    playEffect('tap')
+    playEffect(ml >= 350 ? 'gulp' : 'drop')
+    setDrop((value) => value + 1)
     const before = total
     add(ml)
     analytics.track({ name: 'water_added', ml })
     if (before < goal && before + ml >= goal) {
       void Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success)
-      playEffect('win')
+      playEffect('fanfare')
       setBurst((value) => value + 1)
       // Goal reached: keep the rest of today quiet
       if (useAppStore.getState().remindersEnabled) void scheduleReminders(appReminders())
@@ -52,23 +65,22 @@ export default function HomeScreen() {
         )}
       </View>
 
-      <View className="items-center gap-4 rounded-3xl bg-primary p-6">
-        {burst > 0 && <Confetti burstKey={String(burst)} emojis={['💧', '✨', '💙', '🎉']} />}
+      <Ocean width={width - 32} height={360}>
+        {burst > 0 && <Confetti burstKey={String(burst)} emojis={['💧', '✨', '🐠', '🫧']} />}
         <Cup progress={total / goal} />
-        <View className="items-center">
+        <Droplet dropKey={drop} />
+        <View className="mt-3 items-center">
           <View className="flex-row items-baseline gap-1">
-            <CountUp value={total} className="text-4xl font-extrabold text-primary-foreground" />
-            <Text className="text-lg text-primary-foreground">
-              / {goal.toLocaleString(i18n.language)} ml
-            </Text>
+            <CountUp value={total} className="font-nunito-black text-4xl text-white" />
+            <Text className="text-lg text-white/90">/ {goal.toLocaleString(i18n.language)} ml</Text>
           </View>
-          <Text className="text-primary-foreground">
+          <Text className="font-nunito-semibold text-white/90">
             {left ? t('water.left', { ml: left.toLocaleString(i18n.language) }) : t('water.done')}
           </Text>
         </View>
-      </View>
+      </Ocean>
 
-      <View className="flex-row flex-wrap gap-3">
+      <View className="flex-row gap-2.5">
         {QUICK_ADD_ML.map((ml) => (
           <Pressable
             key={ml}
@@ -76,12 +88,13 @@ export default function HomeScreen() {
             accessibilityLabel={t('water.add', { ml })}
             onPress={() => drink(ml)}
             testID={`add-${ml}`}
-            className="min-w-[45%] flex-1 items-center gap-1 rounded-2xl border border-border bg-card py-4 active:scale-95"
+            className="flex-1 items-center gap-1 rounded-3xl border-2 border-secondary bg-card pb-3 pt-2 active:scale-90 active:bg-secondary"
           >
-            <Text className="text-3xl">
-              {ml >= 500 ? '🍶' : ml >= 350 ? '🥤' : ml >= 250 ? '🥛' : '☕'}
+            <Vessel ml={ml} />
+            <Text className="font-nunito-black text-sm text-primary">+{ml}</Text>
+            <Text variant="caption" tone="muted">
+              ml
             </Text>
-            <Text variant="label">+{ml} ml</Text>
           </Pressable>
         ))}
       </View>
@@ -96,14 +109,14 @@ export default function HomeScreen() {
         />
       )}
 
-      <View className="gap-3 rounded-2xl border border-border bg-card p-4">
+      <View className="gap-3 rounded-3xl border border-border bg-card p-4">
         <Text variant="h3">{t('water.week')}</Text>
         <View className="h-28 flex-row items-end justify-between gap-2">
           {week.map((day) => (
             <View key={day.key} className="flex-1 items-center gap-1">
               <View className="h-20 w-full justify-end overflow-hidden rounded-lg bg-muted">
                 <View
-                  className={day.ml >= goal ? 'bg-primary' : 'bg-primary/50'}
+                  className={day.ml >= goal ? 'bg-aqua' : 'bg-primary/50'}
                   style={{ height: `${Math.min(100, (day.ml / goal) * 100)}%` }}
                 />
               </View>
@@ -118,7 +131,7 @@ export default function HomeScreen() {
       <Pressable
         accessibilityRole="button"
         onPress={() => router.push('/goal')}
-        className="flex-row items-center gap-3 rounded-2xl bg-secondary p-4 active:opacity-70"
+        className="flex-row items-center gap-3 rounded-3xl bg-secondary p-4 active:opacity-70"
       >
         <Text className="text-2xl">🎯</Text>
         <Text variant="label" className="flex-1">
