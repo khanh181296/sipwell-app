@@ -45,10 +45,13 @@ export const useWaterStore = create<WaterState>()(
       add: (ml, now = new Date()) => {
         const day = localDateKey(now)
         const drinks = get().log[day] ?? []
+        // Two taps in the same millisecond still need their own ids
+        let id = `${now.getTime()}`
+        while (drinks.some((drink) => drink.id === id)) id = `${id}-${drinks.length}`
         set({
           log: {
             ...get().log,
-            [day]: [...drinks, { id: `${now.getTime()}`, ml, at: now.getTime() }],
+            [day]: [...drinks, { id, ml, at: now.getTime() }],
           },
         })
       },
