@@ -1,4 +1,4 @@
-import { useWaterStore } from './store'
+import { uniqueIds, useWaterStore } from './store'
 
 describe('water store', () => {
   beforeEach(() => useWaterStore.setState({ log: {} }))
@@ -12,5 +12,11 @@ describe('water store', () => {
     const drinks = Object.values(useWaterStore.getState().log)[0]!
     expect(drinks).toHaveLength(3)
     expect(new Set(drinks.map((drink) => drink.id)).size).toBe(3)
+  })
+
+  it('repairs duplicate ids saved by older builds', () => {
+    const drink = { id: '1', ml: 500, at: 1 }
+    const fixed = uniqueIds({ '2026-10-30': [drink, drink, drink] })['2026-10-30']!
+    expect(new Set(fixed.map((item) => item.id)).size).toBe(3)
   })
 })

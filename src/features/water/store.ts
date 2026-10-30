@@ -12,6 +12,24 @@ import {
   type WaterActivity,
 } from './calc'
 
+/** The same log with every drink's id unique within its day */
+export function uniqueIds(log: DrinkLog): DrinkLog {
+  return Object.fromEntries(
+    Object.entries(log).map(([day, drinks]) => {
+      const seen = new Set<string>()
+      return [
+        day,
+        drinks.map((drink, index) => {
+          let id = drink.id
+          while (seen.has(id)) id = `${drink.id}-${index}`
+          seen.add(id)
+          return id === drink.id ? drink : { ...drink, id }
+        }),
+      ]
+    }),
+  )
+}
+
 export type WaterBody = { weightKg?: number; activity: WaterActivity; hot: boolean }
 
 type WaterState = {
@@ -62,6 +80,14 @@ export const useWaterStore = create<WaterState>()(
         set({ log: { ...get().log, [day]: drinks.slice(0, -1) } })
       },
     }),
-    { name: 'water', storage: createJSONStorage(() => zustandStorage) },
+    {
+      name: 'water',
+      storage: createJSONStorage(() => zustandStorage),
+      // Older builds could give two quick drinks the same id; make them unique when loading
+      merge: (persisted, current) => {
+        const saved = (persisted ?? {}) as Partial<WaterState>
+        return { ...current, ...saved, log: uniqueIds(saved.log ?? current.log) }
+      },
+    },
   ),
 )
