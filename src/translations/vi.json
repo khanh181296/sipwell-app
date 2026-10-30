@@ -229,7 +229,13 @@
     "useSuggestion": "Dùng mục tiêu này",
     "enterWeight": "Nhập cân nặng để nhận gợi ý riêng cho bạn.",
     "orPick": "Hoặc tự chọn mục tiêu",
-    "saveGoal": "Lưu {{ml}} ml mỗi ngày"
+    "saveGoal": "Lưu {{ml}} ml mỗi ngày",
+    "notes": {
+      "plenty": "Hôm nay đủ nước rồi 💙 Khi nào khát hãy uống thêm nhé.",
+      "fast": "Bạn vừa uống khá nhiều trong thời gian ngắn. Uống từ từ thôi: uống dồn một lúc không tốt cho cơ thể.",
+      "tooMuch": "Hôm nay đã quá 5 lít. Uống nhiều hơn hẳn nhu cầu có thể làm rối loạn muối trong máu. Nếu bạn có bệnh thận hoặc tim, hãy hỏi bác sĩ lượng nước phù hợp."
+    },
+    "notMedical": "Lời nhắc nhẹ nhàng, không phải lời khuyên y tế."
   },
   "stats": {
     "title": "Thống kê 📊",

@@ -100,10 +100,11 @@ export function Cup({ progress }: { progress: number }) {
   )
 }
 
-export type CupMood = 'thirsty' | 'meh' | 'happy' | 'full'
+export type CupMood = 'thirsty' | 'meh' | 'happy' | 'full' | 'over'
 
 /** How the cup feels about the share of the goal drunk so far */
 export function moodFor(progress: number): CupMood {
+  if (progress >= 1.5) return 'over'
   if (progress >= 1) return 'full'
   if (progress >= 0.6) return 'happy'
   if (progress >= 0.25) return 'meh'
@@ -116,6 +117,7 @@ const MOUTH: Record<CupMood, string> = {
   meh: 'M15 11 L33 11',
   happy: 'M13 7 Q24 18 35 7',
   full: 'M10 5 Q24 24 38 5 Z',
+  over: 'M18 10 Q24 4 30 10 Q24 16 18 10 Z',
 }
 
 function Face({ mood }: { mood: CupMood }) {
@@ -137,7 +139,7 @@ function Face({ mood }: { mood: CupMood }) {
       ]}
     >
       <Svg width={90} height={60} viewBox="0 0 90 60">
-        {mood === 'full' ? (
+        {mood === 'full' || mood === 'over' ? (
           <>
             <Path
               d="M16 16 Q23 8 30 16"
@@ -174,8 +176,8 @@ function Face({ mood }: { mood: CupMood }) {
             />
           </>
         )}
-        <Circle cx={11} cy={28} r={6} fill="#FFB3A7" />
-        <Circle cx={79} cy={28} r={6} fill="#FFB3A7" />
+        <Circle cx={11} cy={28} r={mood === 'over' ? 9 : 6} fill="#FFB3A7" />
+        <Circle cx={79} cy={28} r={mood === 'over' ? 9 : 6} fill="#FFB3A7" />
         <Path
           d={MOUTH[mood]}
           transform="translate(21 30)"
@@ -183,7 +185,7 @@ function Face({ mood }: { mood: CupMood }) {
           strokeWidth={4.5}
           strokeLinecap="round"
           strokeLinejoin="round"
-          fill={mood === 'full' ? INK : 'none'}
+          fill={mood === 'full' || mood === 'over' ? INK : 'none'}
         />
       </Svg>
     </Animated.View>

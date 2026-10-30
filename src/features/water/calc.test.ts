@@ -1,4 +1,12 @@
-import { bestStreak, dayTotal, goalFromBody, lastDays, reminderTimes, streak } from './calc'
+import {
+  bestStreak,
+  dayTotal,
+  goalFromBody,
+  hydrationNote,
+  lastDays,
+  reminderTimes,
+  streak,
+} from './calc'
 import { moodFor } from './components/cup'
 
 const at = (day: string, ml: number) => ({ id: day + ml, ml, at: 0 })
@@ -61,5 +69,38 @@ describe('water', () => {
       '07:00',
       '08:30',
     ])
+  })
+})
+
+describe('hydrationNote', () => {
+  const now = new Date(2026, 9, 30, 15, 0)
+  const at = (minutesAgo: number, ml: number) => ({
+    id: `${minutesAgo}`,
+    ml,
+    at: now.getTime() - minutesAgo * 60_000,
+  })
+
+  it('stays quiet up to a litre past the goal, spread over the day', () => {
+    expect(hydrationNote([at(300, 500), at(200, 500), at(100, 500)], 2000, now)).toBeNull()
+  })
+
+  it('says it is plenty a litre past the goal', () => {
+    const drinks = [at(400, 750), at(300, 750), at(200, 750), at(100, 750)]
+    expect(hydrationNote(drinks, 2000, now)).toBe('plenty')
+  })
+
+  it('warns about more than a litre in the last hour', () => {
+    expect(hydrationNote([at(50, 500), at(20, 350), at(5, 250)], 2000, now)).toBe('fast')
+    expect(hydrationNote([at(70, 500), at(20, 350), at(5, 250)], 2000, now)).toBeNull()
+  })
+
+  it('warns most clearly past five litres', () => {
+    const drinks = Array.from({ length: 11 }, (_, i) => at(600 - i * 60, 500))
+    expect(hydrationNote(drinks, 2000, now)).toBe('tooMuch')
+  })
+
+  it('does not call a five-litre goal too much on its own', () => {
+    const drinks = Array.from({ length: 11 }, (_, i) => at(600 - i * 60, 500))
+    expect(hydrationNote(drinks, 5000, now)).toBeNull()
   })
 })

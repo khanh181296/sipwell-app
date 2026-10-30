@@ -5,6 +5,7 @@ import { useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Pressable, useWindowDimensions, View } from 'react-native'
 
+import { toast } from '@/components/feedback'
 import { Confetti, CountUp } from '@/components/motion'
 import { Button, Screen, Text } from '@/components/ui'
 import { appReminders, useAppStore } from '@/features/app'
@@ -12,6 +13,7 @@ import {
   Cup,
   dayTotal,
   Droplet,
+  hydrationNote,
   lastDays,
   Ocean,
   QUICK_ADD_ML,
@@ -37,6 +39,7 @@ export default function HomeScreen() {
   const week = useMemo(() => lastDays(log), [log])
   const days = streak(log, goal)
   const left = Math.max(0, goal - total)
+  const note = hydrationNote(log[today] ?? [], goal)
 
   const drink = (ml: number) => {
     void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light)
@@ -45,6 +48,9 @@ export default function HomeScreen() {
     const before = total
     add(ml)
     analytics.track({ name: 'water_added', ml })
+    const after = hydrationNote(useWaterStore.getState().log[today] ?? [], goal)
+    if ((after === 'fast' || after === 'tooMuch') && after !== note)
+      toast.info(t(`water.notes.${after}`))
     if (before < goal && before + ml >= goal) {
       void Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success)
       playEffect('fanfare')
@@ -79,6 +85,22 @@ export default function HomeScreen() {
           </Text>
         </View>
       </Ocean>
+
+      {note && (
+        <View
+          testID="hydration-note"
+          className={
+            note === 'plenty'
+              ? 'gap-1 rounded-3xl bg-secondary p-4'
+              : 'gap-1 rounded-3xl border-2 border-coral bg-coral/15 p-4'
+          }
+        >
+          <Text className="font-nunito-bold leading-6">{t(`water.notes.${note}`)}</Text>
+          <Text variant="caption" tone="muted">
+            {t('water.notMedical')}
+          </Text>
+        </View>
+      )}
 
       <View className="flex-row gap-2.5">
         {QUICK_ADD_ML.map((ml) => (

@@ -229,7 +229,13 @@
     "useSuggestion": "Use this goal",
     "enterWeight": "Enter your weight to get a personal suggestion.",
     "orPick": "Or pick a goal",
-    "saveGoal": "Save {{ml}} ml a day"
+    "saveGoal": "Save {{ml}} ml a day",
+    "notes": {
+      "plenty": "That's plenty for today 💙 Drink more only when you feel thirsty.",
+      "fast": "That's a lot in a short time. Slow down: drinking a lot at once isn't good for your body.",
+      "tooMuch": "Over 5 litres today. Drinking far more than you need can upset the salt balance in your blood. If you have kidney or heart problems, ask your doctor how much is right for you."
+    },
+    "notMedical": "A gentle reminder, not medical advice."
   },
   "stats": {
     "title": "Your stats 📊",

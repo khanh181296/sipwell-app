@@ -103,3 +103,31 @@ export function reminderTimes({ start, end, everyMinutes }: ReminderPlan) {
   for (let at = toMinutes(start); at <= toMinutes(end); at += everyMinutes) times.push(toTime(at))
   return times
 }
+
+/** Above this a day's water is a lot for most adults (kept above any goal the app suggests) */
+export const DAY_CAUTION_ML = 5000
+/** Drinking more than this within an hour is too fast for the kidneys to keep up */
+export const HOUR_CAUTION_ML = 1000
+/** How far past the goal before a gentle "that's plenty" note */
+export const PLENTY_OVER_ML = 1000
+
+export type HydrationNote = 'tooMuch' | 'fast' | 'plenty'
+
+/**
+ * A caution for today's drinking, most serious first: a very large day, a lot within the last
+ * hour, or simply well past the goal. Gentle reminders, not medical advice.
+ */
+export function hydrationNote(
+  drinks: readonly Drink[],
+  goal: number,
+  now = new Date(),
+): HydrationNote | null {
+  const total = drinks.reduce((sum, drink) => sum + drink.ml, 0)
+  const lastHour = drinks
+    .filter((drink) => now.getTime() - drink.at <= 3_600_000)
+    .reduce((sum, drink) => sum + drink.ml, 0)
+  if (total > DAY_CAUTION_ML && total > goal + PLENTY_OVER_ML) return 'tooMuch'
+  if (lastHour > HOUR_CAUTION_ML) return 'fast'
+  if (total >= goal + PLENTY_OVER_ML) return 'plenty'
+  return null
+}

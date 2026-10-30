@@ -229,7 +229,13 @@
     "useSuggestion": "Usar este objetivo",
     "enterWeight": "Introduce tu peso para recibir una sugerencia personal.",
     "orPick": "O elige un objetivo",
-    "saveGoal": "Guardar {{ml}} ml al día"
+    "saveGoal": "Guardar {{ml}} ml al día",
+    "notes": {
+      "plenty": "Ya es suficiente por hoy 💙 Bebe más solo cuando tengas sed.",
+      "fast": "Es mucho en poco tiempo. Ve más despacio: beber mucho de golpe no es bueno para el cuerpo.",
+      "tooMuch": "Más de 5 litros hoy. Beber mucho más de lo que necesitas puede alterar el equilibrio de sal en la sangre. Si tienes problemas de riñón o corazón, pregunta a tu médico cuánto es adecuado para ti."
+    },
+    "notMedical": "Un recordatorio amable, no un consejo médico."
   },
   "stats": {
     "title": "Tus datos 📊",
